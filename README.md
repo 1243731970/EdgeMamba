@@ -1,1 +1,1 @@
-# EdgeMamba
+# OMNISOD
